@@ -1,0 +1,78 @@
+user_input,bot_response
+"Hi, I'd like to order some food.",Sure! What cuisine are you in the mood for?
+"Hi, I'd like to order some dinner.",Sure! What cuisine are you in the mood for?
+"Hi, I'd like to order some meal.",Sure! What cuisine are you in the mood for?
+"Hi, I'd like to order some something to eat.",Sure! What cuisine are you in the mood for?
+"Hi, I'd like to buy some food.",Sure! What cuisine are you in the mood for?
+"Hi, I'd like to purchase some food.",Sure! What cuisine are you in the mood for?
+"Hi, I'd like to place an order some food.",Sure! What cuisine are you in the mood for?
+Can you show me some vegetarian options?,"We have vegetarian pizza, pasta, salads, and wraps."
+Can you show me some vegan options?,"We have vegetarian pizza, pasta, salads, and wraps."
+Can you show me some plant-based options?,"We have vegetarian pizza, pasta, salads, and wraps."
+What's the price of a Margherita pizza?,A Margherita pizza costs $10. Would you like to order it?
+What's the price of a Margherita pasta?,A Margherita pizza costs $10. Would you like to order it?
+What's the price of a Margherita burger?,A Margherita pizza costs $10. Would you like to order it?
+What's the price of a Margherita salad?,A Margherita pizza costs $10. Would you like to order it?
+"Yes, I’ll take one medium Margherita pizza.",Got it! Would you like any drinks or sides with that?
+"Yes, I’ll take one medium Margherita pasta.",Got it! Would you like any drinks or sides with that?
+"Yes, I’ll take one medium Margherita burger.",Got it! Would you like any drinks or sides with that?
+"Yes, I’ll take one medium Margherita salad.",Got it! Would you like any drinks or sides with that?
+How long will it take to deliver?,Delivery usually takes 30-40 minutes.
+How long will it take to deliver?,Delivery usually takes 30-40 minutes.
+How long will it take to deliver?,Delivery usually takes 30-40 minutes.
+How long will it take to deliver?,Delivery usually takes 30-40 minutes.
+How long will it take to deliver?,Delivery usually takes 30-40 minutes.
+How long will it take to deliver?,Delivery usually takes 30-40 minutes.
+Can I cancel my order?,"Sure, but cancellations are only free within 5 minutes of placing the order. Shall I proceed?"
+Can I cancel my buy?,"Sure, but cancellations are only free within 5 minutes of placing the order. Shall I proceed?"
+Can I cancel my purchase?,"Sure, but cancellations are only free within 5 minutes of placing the order. Shall I proceed?"
+Can I cancel my place an order?,"Sure, but cancellations are only free within 5 minutes of placing the order. Shall I proceed?"
+I need to update my delivery address.,No problem. Please share the new delivery address.
+I need to update my shipping address.,No problem. Please share the new delivery address.
+I need to update my drop-off address.,No problem. Please share the new delivery address.
+I need to update my delivery address.,No problem. Please share the new delivery address.
+I need to update my delivery address.,No problem. Please share the new delivery address.
+I need to update my delivery address.,No problem. Please share the new delivery address.
+I need to update my delivery address.,No problem. Please share the new delivery address.
+I need to update my delivery address.,No problem. Please share the new delivery address.
+Where is my order?,Let me check... Your order is on the way and should arrive in 10 minutes.
+Where is my buy?,Let me check... Your order is on the way and should arrive in 10 minutes.
+Where is my purchase?,Let me check... Your order is on the way and should arrive in 10 minutes.
+Where is my place an order?,Let me check... Your order is on the way and should arrive in 10 minutes.
+"My pizza is cold, can I get a replacement?",I’m sorry to hear that. We can send a replacement or offer a refund. What works best for you?
+"My pasta is cold, can I get a replacement?",I’m sorry to hear that. We can send a replacement or offer a refund. What works best for you?
+"My burger is cold, can I get a replacement?",I’m sorry to hear that. We can send a replacement or offer a refund. What works best for you?
+"My salad is cold, can I get a replacement?",I’m sorry to hear that. We can send a replacement or offer a refund. What works best for you?
+Can I pay with PayPal?,"Yes, PayPal is accepted. You can also pay via card or cash on delivery."
+What’s on your vegan menu?,"We have vegan pasta, vegan burgers, and vegan salads."
+Do you have gluten-free options?,"Yes, we offer gluten-free pizza and pasta. Would you like to see the menu?"
+Is there a delivery fee?,"Delivery is free for orders above $20. Otherwise, it’s $2.50."
+Is there a shipping fee?,"Delivery is free for orders above $20. Otherwise, it’s $2.50."
+Is there a drop-off fee?,"Delivery is free for orders above $20. Otherwise, it’s $2.50."
+Is there a delivery fee?,"Delivery is free for orders above $20. Otherwise, it’s $2.50."
+Is there a delivery fee?,"Delivery is free for orders above $20. Otherwise, it’s $2.50."
+Is there a delivery fee?,"Delivery is free for orders above $20. Otherwise, it’s $2.50."
+Is there a delivery fee?,"Delivery is free for orders above $20. Otherwise, it’s $2.50."
+Is there a delivery fee?,"Delivery is free for orders above $20. Otherwise, it’s $2.50."
+Can I schedule an order for tomorrow?,Absolutely! Please let me know the time and address for delivery.
+Can I schedule an buy for tomorrow?,Absolutely! Please let me know the time and address for delivery.
+Can I schedule an purchase for tomorrow?,Absolutely! Please let me know the time and address for delivery.
+Can I schedule an place an order for tomorrow?,Absolutely! Please let me know the time and address for delivery.
+Do you have a kids’ menu?,"Yes, we offer kids’ burgers, mini pizzas, and mac & cheese."
+What’s your refund policy?,Refunds are available for canceled orders or food quality issues.
+Do you offer contactless delivery?,"Yes, we offer contactless delivery. Let us know if you prefer it."
+Do you offer contactless shipping?,"Yes, we offer contactless delivery. Let us know if you prefer it."
+Do you offer contactless drop-off?,"Yes, we offer contactless delivery. Let us know if you prefer it."
+Do you offer contactless delivery?,"Yes, we offer contactless delivery. Let us know if you prefer it."
+Do you offer contactless delivery?,"Yes, we offer contactless delivery. Let us know if you prefer it."
+Do you offer contactless delivery?,"Yes, we offer contactless delivery. Let us know if you prefer it."
+Do you offer contactless delivery?,"Yes, we offer contactless delivery. Let us know if you prefer it."
+Do you offer contactless delivery?,"Yes, we offer contactless delivery. Let us know if you prefer it."
+Are there any ongoing deals?,"Yes, we have a 'Buy 1 Get 1 Free' deal on pizzas."
+Do you deliver to my area?,"Please share your zip code, and I’ll check for you."
+Do you deliver to New York?,"Please share your zip code, and I’ll check for you."
+Do you deliver to Los Angeles?,"Please share your zip code, and I’ll check for you."
+Do you deliver to Chicago?,"Please share your zip code, and I’ll check for you."
+Do you deliver to San Francisco?,"Please share your zip code, and I’ll check for you."
+Do you deliver to Austin?,"Please share your zip code, and I’ll check for you."
+What’s your cancellation fee?,There’s no cancellation fee if done within 5 minutes of ordering.
