@@ -11,6 +11,10 @@ Four practical implementations for document processing, model fine-tuning, data 
 | [Natural language to SQL](applications/natural-language-sql/README.md) | Explore ad hoc reporting questions against a sample database. | SQLite, LangChain, FAISS, OpenAI |
 | [Review sentiment analysis](applications/review-sentiment/README.md) | Classify review text for customer support triage. | Streamlit, Google Gen AI SDK, Gemini |
 
+## Related standalone project
+
+[Multilingual Text Translator and Speech Generator](https://github.com/VenkateshKrishnamoorthy89/Text_Translation_App_Python) demonstrates document extraction, LLM-powered translation and speech generation in Streamlit.
+
 ## Setup
 
 Open each application's README for its entry point, dependencies, and input requirements. Run notebooks from their application directories. Set any required credentials in the shell or notebook kernel using the names in `.env.example`. The template is a reference for environment variable names. Dependencies are documented per application, since the selected originals provide no dependency manifests.
